@@ -38,15 +38,13 @@
 
 
 **실행 화면          **<br/>
-![image](/uploads/b7bebbeff4f06df90eb022f57ea27e01/image.png)
-![image](/uploads/654e214e906c76027ee39f500c27fea2/image.png)<br/>    <br/>                    
-
-
+<img width="841" alt="Screen Shot 2020-04-16 at 22 25 00" src="https://user-images.githubusercontent.com/49283235/79461720-8321ba80-8031-11ea-87a8-5ae9cdb2ed8a.png">
+<br/>                    
 
 
 ** 결과 분석          **<br/>
  평균적으로 random restart를 몇 번 하는지 알아보기 위해, HillClimbing 클래스에 randomRestarts 변수를 선언하고 평균적인 횟수를 측정해 보았다.
 아래는 프로그램을 20번 실행하여 도출된 random Restarts 횟수를 정리한 표이다.
-![image](/uploads/c48e57a2502793254d8ada7027348ce8/image.png)<br/>    
+<img width="844" alt="Screen Shot 2020-04-16 at 22 25 11" src="https://user-images.githubusercontent.com/49283235/79461949-d267eb00-8031-11ea-9d2f-7f40b2d68395.png"> <br/> 
 
 실행 결과, 평균적으로 약 5.8 번의 random Restarts를 한 후 정답이 나오는 것을 확인할 수 있었다.
