@@ -7,8 +7,8 @@ N-Queens problem by using Genetic Algorithm
 * N x N개의 체스판이 있다.
 * N개의 Queen이 서로 공격하지 않아야 한다. (Queen은 가로, 세로, 대각선의 말들을 모두 공격할 수 있다.)
 * N = 8일 때의 답 예시
-> ![image](/uploads/d8ad96b9e522201cf7be8f385f96ed77/image.png)
-![image](/uploads/cf3401e72f3661dd3f19eefbccb419f1/image.png)
+> <img width="340" alt="Screen Shot 2020-04-16 at 22 25 34" src="https://user-images.githubusercontent.com/49283235/79462019-ed3a5f80-8031-11ea-9652-cbd19a507350.png">
+<br/>
 
 
 
@@ -16,7 +16,8 @@ N-Queens problem by using Genetic Algorithm
 * Genetic Algorithm을 사용하여 해결한다.
 * 한 세대에서 답이 존재하면 이를 0~(n-1)까지의 column에 있는 각 Queen의 row 위치를 한 줄에 출력한다.
 * 입력 형식은 Argument로 주어진다. 첫 번째는 N을 입력받고 두 번째는 결과 출력 파일의 절대경로를 입력받는다.
-> ![image](/uploads/4e78739b81cd5c13b751ff36dccc1158/image.png)
+> <img width="694" alt="Screen Shot 2020-04-16 at 22 25 48" src="https://user-images.githubusercontent.com/49283235/79462094-08a56a80-8032-11ea-8d7b-df9c388f8a99.png">
+<br/>
 * 출력 파일의 이름은 'resultN.txt'로 한다. 예를 들어 N=7일 때, 파일의 이름은 'result7.txt'이다. 모든 공백은 스페이스바 한 칸으로 한다.
 
 
@@ -52,9 +53,8 @@ N-Queens problem by using Genetic Algorithm
 
 
 ## [실행 결과 및 분석]
-![image](/uploads/d4337899bbc884b9db91cb3dcea87a6a/image.png)
-![image](/uploads/39b1e8ff56753edac8511dc49c96cf7b/image.png)
-![image](/uploads/763910c29dfd7a0b82dc9f49ecf57210/image.png)
+<img width="446" alt="Screen Shot 2020-04-16 at 22 26 03" src="https://user-images.githubusercontent.com/49283235/79462155-1b1fa400-8032-11ea-9655-a35c7fd2d050.png">
+
 
 Population이 너무 많으면 계산량이 많아져 maxScore의 증가속도가 느린 것을 확인할 수 있었다. 반대로 Population이 너무 적어도 maxScore로 올라가는 계산이 느렸는데, 이는 다양한 종류의 유전자가 없는 환경이기 때문이라고 생각한다. 몇 번의 실험 결과 100~500 사이의 값이 실험환경에서 가장 적합한 성능을 보였기 때문에 population size = 100으로 설정하였다.
 
