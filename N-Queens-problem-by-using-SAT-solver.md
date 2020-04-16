@@ -6,10 +6,6 @@ N-Queens problem by using SAT solver
 ### 1. About N-Queens Problem
 * N x N개의 체스판이 있다.
 * N개의 Queen이 서로 공격하지 않아야 한다. (Queen은 가로, 세로, 대각선의 말들을 모두 공격할 수 있다.)
-* N = 8일 때의 답 예시
-> ![image](/uploads/d8ad96b9e522201cf7be8f385f96ed77/image.png)
-![image](/uploads/cf3401e72f3661dd3f19eefbccb419f1/image.png)
-
 
 
 ### 2. N-Queens Problem 해결
@@ -17,9 +13,11 @@ N-Queens problem by using SAT solver
 * N = 20 기준으로, N-Queens Native보다 X배 빠른만큼 구현 점수에 X점을 부여한다.
 * 예를 들어, 30배 빨라지면 구현점수 30점을 받을 수 있고, 100배 이상 빨라지면 구현 점수를 모두 받을 수 있다.
 * 입력 형식은 다음과 같이 받을 수 있도록 한다.
->![image](/uploads/f184bc6d7f0e18000d57f85e84824e4b/image.png)
+><img width="567" alt="Screen Shot 2020-04-16 at 22 26 43" src="https://user-images.githubusercontent.com/49283235/79462289-3b4f6300-8032-11ea-8f8a-a00dc0ff496c.png">
+
 * 출력 형식은 다음과 같이 1차원 배열로 queen의 위치를 표기하고, queen의 위치는 1부터 N으로 한다. 마지막에는 elapsed time을 적어준다.
->![image](/uploads/7c61a876f85766e2397693fe6e60f7aa/image.png)
+><img width="820" alt="Screen Shot 2020-04-16 at 22 26 52" src="https://user-images.githubusercontent.com/49283235/79462378-5d48e580-8032-11ea-9369-2672bf67181b.png">
+
 
 
 
@@ -32,11 +30,12 @@ N-Queens problem by using SAT solver
 
 ## [실행 결과 및 분석]
 < nQueensNaive.py >
-![image](/uploads/ae7af3a66711931dfd5a142731948cd0/image.png)
-![image](/uploads/7d866f44b73aa7aa92efa39294407507/image.png)
+<img width="848" alt="Screen Shot 2020-04-16 at 22 27 07" src="https://user-images.githubusercontent.com/49283235/79462418-69cd3e00-8032-11ea-8620-2d7628614784.png">
+
 
 < nQueensOpt.py >
-![image](/uploads/6df46a5a217abf262d7ba3aaeca3b624/image.png)
+<img width="848" alt="Screen Shot 2020-04-16 at 22 27 18" src="https://user-images.githubusercontent.com/49283235/79462453-7487d300-8032-11ea-9c1c-43f3931b5d4e.png">
+
 
 # Optimization method
 기존 nQueensNaive의 코드는 2차원 배열을 이용하였는데, 실행시간을 줄이기 위해서는 이를 1차원 배열로 바꿔야겠다고 판단했다.
